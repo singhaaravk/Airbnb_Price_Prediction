@@ -1,0 +1,31 @@
+# AWS credentials and secrets
+.env
+.env.*
+*.pem
+credentials
+.aws/
+
+# Ignore CSV and Excel files by default
+*.csv
+*.xlsx
+
+# Keep model comparison results
+!results/model_comparison.csv
+
+# MLflow files
+mlflow/
+mlruns/
+*.db
+
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
